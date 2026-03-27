@@ -1,0 +1,235 @@
+﻿Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 91.0.0 (98.0.0 available)
+  analyzer 8.4.1 (12.0.0 available)
+  archive 4.0.7 (4.0.9 available)
+  characters 1.4.0 (1.4.1 available)
+  ffi 2.1.4 (2.2.0 available)
+  flutter_launcher_icons 0.13.1 (0.14.4 available)
+  image 4.5.4 (4.8.0 available)
+  json_annotation 4.9.0 (4.11.0 available)
+  matcher 0.12.17 (0.12.19 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.2 available)
+  mqtt_client 9.8.1 (10.11.9 available)
+  petitparser 7.0.1 (7.0.2 available)
+  posix 6.0.3 (6.5.0 available)
+  source_span 1.10.1 (1.10.2 available)
+  test 1.26.3 (1.31.0 available)
+  test_api 0.7.7 (0.7.11 available)
+  test_core 0.6.12 (0.6.17 available)
+  vector_math 2.2.0 (2.3.0 available)
+Got dependencies!
+19 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Compiling lib\main.dart for the Web...                          
+flutter : Wasm dry run 
+succeeded. Consider building 
+and testing your application 
+with the `--wasm` flag. See 
+docs for more info: https://d
+ocs.flutter.dev/platform-inte
+gration/web/wasm
+En línea: 1 Carácter: 1
++ flutter build web > 
+build_out.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Wasm dr  
+  y run su...ration/web/wa   
+ sm:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+Use --no-wasm-dry-run to 
+disable these warnings.
+Target dart2js failed: 
+ProcessException: Process 
+exited abnormally with exit 
+code 1:
+lib/providers/plant_provider.
+dart:25:32:
+Error: Method not found: 
+'StateProvider'.
+final mqttConnectionProvider 
+= StateProvider<bool>((ref) 
+=> false);
+                             
+  ^^^^^^^^^^^^^
+lib/services/notification_ser
+vice.dart:35:54:
+Error: Too many positional 
+arguments: 0 allowed, but 1 
+found.
+    await _flutterLocalNotifi
+cationsPlugin.initialize(
+                             
+                        ^
+lib/services/notification_ser
+vice.dart:57:14:
+Error: The argument type 
+'int' can't be assigned to 
+the parameter type 'Color?'.
+ - 'Color' is from 'dart:ui'.
+      color: 0xFF4CAF50, // 
+Green color hint
+             ^
+lib/services/notification_ser
+vice.dart:68:48:
+Error: Too many positional 
+arguments: 0 allowed, but 4 
+found.
+    await _flutterLocalNotifi
+cationsPlugin.show(
+                             
+                  ^
+Error: Compilation failed.
+  Command: 
+C:\Users\cesar\Flutter SDK\fl
+utter\bin\cache\dart-sdk\bin\
+dart.exe compile js --platfor
+m-binaries=C:\Users\cesar\Flu
+tter SDK\flutter\bin\cache\fl
+utter_web_sdk\kernel 
+--invoker=flutter_tool 
+-Ddart.vm.product=true 
+-DFLUTTER_VERSION=3.38.1 
+-DFLUTTER_CHANNEL=stable -DFL
+UTTER_GIT_URL=https://github.
+com/flutter/flutter.git -DFLU
+TTER_FRAMEWORK_REVISION=b45fa
+18946 -DFLUTTER_ENGINE_REVISI
+ON=b5990e5ccc -DFLUTTER_DART_
+VERSION=3.10.0 
+-DFLUTTER_WEB_USE_SKIA=true -
+DFLUTTER_WEB_USE_SKWASM=false
+ -DFLUTTER_WEB_CANVASKIT_URL=
+https://www.gstatic.com/flutt
+er-canvaskit/b5990e5ccc5e325f
+d24f0746e7d6689bbebc7c65/ 
+--native-null-assertions 
+--no-source-maps -O4 
+--minify -o C:\Users\cesar\On
+eDrive\Documentos\8vo semestr
+e\version_2_app_monitoreo_rie
+go\.dart_tool\flutter_build\2
+e565b1079cb7688c1ecc88648bebc
+ce\app.dill --packages=C:\Use
+rs\cesar\OneDrive\Documentos\
+8vo semestre\version_2_app_mo
+nitoreo_riego\.dart_tool\pack
+age_config.json --cfe-only C:
+\Users\cesar\OneDrive\Documen
+tos\8vo semestre\version_2_ap
+p_monitoreo_riego\.dart_tool\
+flutter_build\2e565b1079cb768
+8c1ecc88648bebcce\main.dart
+#0      
+RunResult.throwException (pac
+kage:flutter_tools/src/base/p
+rocess.dart:153:5)
+#1      
+_DefaultProcessUtils.run (pac
+kage:flutter_tools/src/base/p
+rocess.dart:379:19)
+<asynchronous suspension>
+#2      Dart2JSTarget.build (
+package:flutter_tools/src/bui
+ld_system/targets/web.dart:20
+7:5)
+<asynchronous suspension>
+#3      _BuildInstance._invok
+eInternal (package:flutter_to
+ols/src/build_system/build_sy
+stem.dart:873:9)
+<asynchronous suspension>
+#4      
+Future.wait.<anonymous 
+closure> (dart:async/future.d
+art:546:21)
+<asynchronous suspension>
+#5      
+_BuildInstance.invokeTarget (
+package:flutter_tools/src/bui
+ld_system/build_system.dart:8
+11:32)
+<asynchronous suspension>
+#6      
+Future.wait.<anonymous 
+closure> (dart:async/future.d
+art:546:21)
+<asynchronous suspension>
+#7      
+_BuildInstance.invokeTarget (
+package:flutter_tools/src/bui
+ld_system/build_system.dart:8
+11:32)
+<asynchronous suspension>
+#8      
+FlutterBuildSystem.build (pac
+kage:flutter_tools/src/build_
+system/build_system.dart:631:
+16)
+<asynchronous suspension>
+#9      WebBuilder.buildWeb (
+package:flutter_tools/src/web
+/compile.dart:94:34)
+<asynchronous suspension>
+#10     
+BuildWebCommand.runCommand (p
+ackage:flutter_tools/src/comm
+ands/build_web.dart:296:5)
+<asynchronous suspension>
+#11     FlutterCommand.run.<a
+nonymous closure> (package:fl
+utter_tools/src/runner/flutte
+r_command.dart:1559:27)
+<asynchronous suspension>
+#12     
+AppContext.run.<anonymous 
+closure> (package:flutter_too
+ls/src/base/context.dart:154:
+19)
+<asynchronous suspension>
+#13     
+CommandRunner.runCommand (pac
+kage:args/command_runner.dart
+:212:13)
+<asynchronous suspension>
+#14     FlutterCommandRunner.
+runCommand.<anonymous 
+closure> (package:flutter_too
+ls/src/runner/flutter_command
+_runner.dart:487:9)
+<asynchronous suspension>
+#15     
+AppContext.run.<anonymous 
+closure> (package:flutter_too
+ls/src/base/context.dart:154:
+19)
+<asynchronous suspension>
+#16     FlutterCommandRunner.
+runCommand (package:flutter_t
+ools/src/runner/flutter_comma
+nd_runner.dart:422:5)
+<asynchronous suspension>
+#17     run.<anonymous 
+closure>.<anonymous closure> 
+(package:flutter_tools/runner
+.dart:101:11)
+<asynchronous suspension>
+#18     
+AppContext.run.<anonymous 
+closure> (package:flutter_too
+ls/src/base/context.dart:154:
+19)
+<asynchronous suspension>
+#19     main (package:flutter
+_tools/executable.dart:103:3)
+<asynchronous suspension>
+
+Compiling lib\main.dart for the Web...                             59.1s
+Error: Failed to compile 
+application for the Web.
