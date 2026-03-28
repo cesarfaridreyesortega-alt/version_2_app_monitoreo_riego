@@ -1,0 +1,49 @@
+
+┌─────────────────────────────────────────────────────────┐
+│ A new version of Flutter is available!                  │
+│                                                         │
+│ To update to the latest version, run "flutter upgrade". │
+└─────────────────────────────────────────────────────────┘
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 91.0.0 (98.0.0 available)
+  analyzer 8.4.1 (12.0.0 available)
+  archive 4.0.7 (4.0.9 available)
+  async 2.13.0 (2.13.1 available)
+  characters 1.4.0 (1.4.1 available)
+  cupertino_icons 1.0.8 (1.0.9 available)
+  ffi 2.1.4 (2.2.0 available)
+  flutter_launcher_icons 0.13.1 (0.14.4 available)
+  image 4.5.4 (4.8.0 available)
+  json_annotation 4.9.0 (4.11.0 available)
+  matcher 0.12.17 (0.12.19 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.2 available)
+  mqtt_client 9.8.1 (10.11.10 available)
+  petitparser 7.0.1 (7.0.2 available)
+  posix 6.0.3 (6.5.0 available)
+  source_span 1.10.1 (1.10.2 available)
+  test 1.26.3 (1.31.0 available)
+  test_api 0.7.7 (0.7.11 available)
+  test_core 0.6.12 (0.6.17 available)
+  vector_math 2.2.0 (2.3.0 available)
+Got dependencies!
+21 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing version_2_app_monitoreo_riego...                      
+
+warning - The include file 'package:flutter_lints/flutter.yaml' in 'C:\Users\cesar\OneDrive\Documentos\8vo semestre\version_2_app_monitoreo_riego\analysis_options.yaml' can't be found when analyzing 'C:\Users\cesar\OneDrive\Documentos\8vo semestre\version_2_app_monitoreo_riego' - analysis_options.yaml:10:10 - include_file_not_found
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:50:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:50:97 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\humidity_indicator.dart:25:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\humidity_indicator.dart:76:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\state_controls_card.dart:27:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\state_controls_card.dart:46:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\state_controls_card.dart:128:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\state_controls_card.dart:194:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_tank_indicator.dart:50:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_tank_indicator.dart:106:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_tank_indicator.dart:155:23 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_tank_indicator.dart:159:23 - deprecated_member_use
+
+13 issues found. (ran in 4.6s)

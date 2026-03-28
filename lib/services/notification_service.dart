@@ -44,7 +44,13 @@ class NotificationService {
     // Usamos `dynamic` para saltar las inconsistencias estáticas de la API
     // entre las plataformas web y móvil y diferentes versiones del plugin.
     dynamic plugin = _flutterLocalNotificationsPlugin;
-    
+
+    // Solicitar permisos explícitamente en Android 13+
+    final AndroidFlutterLocalNotificationsPlugin? androidImplementation =
+        _flutterLocalNotificationsPlugin.resolvePlatformSpecificImplementation<
+            AndroidFlutterLocalNotificationsPlugin>();
+    await androidImplementation?.requestNotificationsPermission();
+
     await plugin.initialize(
       initializationSettings,
     );

@@ -4,6 +4,9 @@ import 'package:version_2_app_monitoreo_riego/providers/plant_provider.dart';
 import 'package:version_2_app_monitoreo_riego/widgets/humidity_indicator.dart';
 import 'package:version_2_app_monitoreo_riego/widgets/water_tank_indicator.dart';
 import 'package:version_2_app_monitoreo_riego/widgets/state_controls_card.dart';
+import 'package:version_2_app_monitoreo_riego/widgets/humidity_chart.dart';
+import 'package:version_2_app_monitoreo_riego/services/database_service.dart';
+import 'package:version_2_app_monitoreo_riego/services/pdf_service.dart';
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
@@ -105,12 +108,70 @@ class HomeScreen extends ConsumerWidget {
                           ),
                         ],
                       ),
+                      const SizedBox(height: 16),
+                      SizedBox(
+                        width: double.infinity,
+                        child: ElevatedButton.icon(
+                          onPressed: () async {
+                            final confirm = await showDialog<bool>(
+                              context: context,
+                              builder: (context) => AlertDialog(
+                                title: const Text('Descargar Reporte'),
+                                content: const Text('¿Deseas generar y descargar el reporte mensual en PDF?'),
+                                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+                                actions: [
+                                  TextButton(
+                                    onPressed: () => Navigator.pop(context, false),
+                                    child: const Text('Cancelar', style: TextStyle(color: Colors.grey)),
+                                  ),
+                                  ElevatedButton(
+                                    onPressed: () => Navigator.pop(context, true),
+                                    style: ElevatedButton.styleFrom(backgroundColor: Colors.blue),
+                                    child: const Text('Descargar', style: TextStyle(color: Colors.white)),
+                                  ),
+                                ],
+                              ),
+                            );
+
+                            if (confirm != true) return;
+
+                            // Buscar últimos 30 días
+                            final start = DateTime.now().subtract(const Duration(days: 30));
+                            final records = await DatabaseService.instance.getReadingsSince(start);
+                            
+                            if (records.isEmpty) {
+                              if (context.mounted) {
+                                ScaffoldMessenger.of(context).showSnackBar(
+                                  const SnackBar(content: Text('Aún no hay datos. Espera a que la tarjeta envíe la primera lectura.')),
+                                );
+                              }
+                              return;
+                            }
+                            await PdfService.generateAndPrintReport(records);
+                          },
+                          icon: const Icon(Icons.picture_as_pdf, color: Colors.white),
+                          label: const Text(
+                            'Generar Reporte Mensual',
+                            style: TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.bold),
+                          ),
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: Colors.redAccent,
+                            padding: const EdgeInsets.symmetric(vertical: 16),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(20),
+                            ),
+                          ),
+                        ),
+                      ),
                       const SizedBox(height: 24),
                       StateControlsCard(
                         state: state,
                         onModeChange: notifier.changeMode,
                         onPumpCommand: notifier.commandPump,
                       ),
+                      const SizedBox(height: 24),
+                      const HumidityChart(),
+                      const SizedBox(height: 24),
                     ],
                   ),
                 ),
